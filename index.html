@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>創辦人永續交棒輔導規劃</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-area">
+                <h1>創辦人永續交棒輔導規劃</h1>
+                <p>從接班困境到遺澤傳承的系統化解決方案</p>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn active" data-target="tasks-view">專案展開任務</button>
+                <button class="nav-btn" data-target="forms-view">表格清單工具</button>
+                <button class="nav-btn" data-target="glossary-view">名詞解釋查詢</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content container">
+
+        <!-- View: Tasks List -->
+        <section id="tasks-view" class="view-section active">
+            <div class="section-header">
+                <h2>專案輔導任務展開</h2>
+                <p>點擊各階段查看詳細任務內容與產出成果</p>
+            </div>
+            <div class="tasks-grid" id="tasks-container">
+                <!-- Tasks will be injected here via JS -->
+            </div>
+        </section>
+
+        <!-- View: Single Task Detail (Hidden by default) -->
+        <section id="task-detail-view" class="view-section hidden">
+            <button class="back-btn" id="task-back-btn">← 返回任務列表</button>
+            <div id="task-detail-content">
+                <!-- Detail content injected here -->
+            </div>
+        </section>
+
+        <!-- View: Forms List -->
+        <section id="forms-view" class="view-section hidden">
+            <div class="section-header">
+                <h2>實用表格與清單工具</h2>
+                <p>提供檢核、評估與規劃所需的標準化表單，支援列印輸出</p>
+            </div>
+            <div class="forms-list" id="forms-container">
+                <!-- Forms list injected here -->
+            </div>
+        </section>
+
+        <!-- View: Form Detail / Print View -->
+        <section id="form-detail-view" class="view-section hidden">
+            <div class="form-detail-header no-print">
+                <button class="back-btn" id="form-back-btn">← 返回清單</button>
+                <button class="action-btn print-btn" onclick="window.print()">列印 / 另存 PDF</button>
+            </div>
+            <div id="form-render-area" class="paper-sheet">
+                <!-- Form content injected here -->
+            </div>
+        </section>
+
+        <!-- View: Glossary -->
+        <section id="glossary-view" class="view-section hidden">
+            <div class="section-header">
+                <h2>名詞解釋與關鍵字查詢</h2>
+                <div class="search-box">
+                    <input type="text" id="glossary-search" placeholder="輸入關鍵字查詢 (如: ESOP, 遺澤...)">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+            <div class="glossary-grid" id="glossary-container">
+                <!-- Glossary items injected here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 創辦人永續交棒輔導專案 | Designed for Professional Success</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
